@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://img.freepik.com/free-vector/gradient-music-notes-background_23-2151320190.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.music-container {
+    background-color: rgba(235, 240, 236, 0.803); /* Darker shade for better contrast */
+    color: #ffffff; /* White text for readability */
+    padding: 20px;
+    border-radius: 15px; /* Softer corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7); /* Darker shadow for depth */
+    text-align: center;
+    width: 320px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #ff4081; /* Bright pink to stand out */
+}
+
+.player {
+    margin-bottom: 20px;
+}
+
+#currentTrack {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #ff4081; /* Bright pink for the current song title */
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly opaque white for list items */
+    margin: 8px 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: #ffffff; /* White text for all list items for visibility */
+}
+
+li:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Lighter on hover */
+}
+
+li.active {
+    background-color: #ff4081; /* Bright pink for active song */
+    font-weight: bold;
+    color: #ffffff; /* White for active text for better visibility */
+    border: 2px solid #ffffff; /* White border for better visibility of the active song */
+}
+
+.volume-slider {
+    margin-top: 10px;
+    color: #ff4081; /* Use bright pink for volume control label */
+}
+
+input[type="range"] {
+    width: 100%;
+    appearance: none; /* Remove default styling */
+    background: rgba(255, 255, 255, 0.1); /* Slightly opaque background for the slider */
+    height: 6px; /* Height of the track */
+    border-radius: 5px; /* Rounded edges */
+    outline: none; /* Remove outline */
+}
+
+/* Slider thumb styling */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; /* Remove default styling */
+    appearance: none; /* Remove default styling */
+    width: 20px; /* Width of the thumb */
+    height: 20px; /* Height of the thumb */
+    border-radius: 50%; /* Round thumb */
+    background: #ff4081; /* Bright pink thumb */
+    cursor: pointer; /* Pointer cursor on hover */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* Subtle shadow for thumb */
+}
+
+/* Slider thumb hover effect */
+input[type="range"]::-webkit-slider-thumb:hover {
+    background: #e91e63; /* Slightly darker pink on hover */
+}
+
+/* Additional styles for Firefox */
+input[type="range"]::-moz-range-thumb {
+    width: 20px; /* Width of the thumb */
+    height: 20px; /* Height of the thumb */
+    border-radius: 50%; /* Round thumb */
+    background: #ff4081; /* Bright pink thumb */
+    cursor: pointer; /* Pointer cursor on hover */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* Subtle shadow for thumb */
+}
+
+input[type="range"]::-moz-range-track {
+    background: rgba(255, 255, 255, 0.1); /* Slightly opaque background for the track */
+    border-radius: 5px; /* Rounded edges */
+}
